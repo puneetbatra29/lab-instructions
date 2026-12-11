@@ -53,13 +53,6 @@
 * [On-Prem Practicum](9-on-prem-practicum/README.md)
   * [🏠 Deploy LLMs](9-on-prem-practicum/1-deploy-llms.md)
   * [🔄 Update Canopy](9-on-prem-practicum/2-update-canopy.md)
-* [The Fitness Program](10-model-optimization/README.md)
-  <!-- * [🧮 Understanding Quantization](10-model-optimization/1-foundations.md) -->
-  * [🔧 LLM-Compressor](10-model-optimization/2-llm-compressor.md)
-  <!-- * [⚡ Advanced Quantization](10-model-optimization/3-advanced-quantization.md) -->
-  * [📊 Evaluation](10-model-optimization/4-evaluation.md)
-  * [🏋 Update Canopy](10-model-optimization/5-update-canopy.md)
-  * [🤓 Extra Credits - Quantization](./10-model-optimization/99-extra-credits.md)
 * [Supply & Demand 101](11-maas/README.md)
   * [🧠 Understanding MaaS](11-maas/1-understanding-maas.md)
   * [🚀 Deploy LiteMaaS](11-maas/2-deploy-litemaas.md)
